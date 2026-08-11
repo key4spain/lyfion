@@ -540,6 +540,16 @@ export function Footer({ locale }: { locale: Locale }) {
             </nav>
             <FooterSignal locale={locale} />
             <FooterSocial />
+            <p className="text-xs text-center" style={{ color: "rgba(255,255,255,0.55)" }}>
+              {f.networkLabel}{" "}
+              <a
+                href="https://lyfion.ai"
+                className="transition-colors hover:text-white"
+                style={{ color: "rgba(45,212,191,0.9)", textDecoration: "none" }}
+              >
+                lyfion.ai
+              </a>
+            </p>
           </div>
 
           {/* Secondary entity */}

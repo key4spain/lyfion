@@ -946,6 +946,7 @@ export const es: Content = {
     signalReview: "Revisión",
     signalBuild: "Construcción",
     signalProduction: "Producción",
+    networkLabel: "Rama de visibilidad en IA:",
     tagline:
       "Sistemas prácticos para webs, captación, flujos de trabajo y producción asistida por IA.",
     rights: "© 2026 Lyfion.digital. Todos los derechos reservados.",

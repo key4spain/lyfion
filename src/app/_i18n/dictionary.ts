@@ -262,6 +262,7 @@ export interface Content {
     signalReview: string;
     signalBuild: string;
     signalProduction: string;
+    networkLabel: string;
     tagline: string;
     rights: string;
   };

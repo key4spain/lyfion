@@ -946,6 +946,7 @@ export const en: Content = {
     signalReview: "Review",
     signalBuild: "Build",
     signalProduction: "Production",
+    networkLabel: "AI visibility arm:",
     tagline:
       "Practical systems for websites, intake, workflows, and AI-assisted production.",
     rights: "© 2026 Lyfion.digital. All rights reserved.",
